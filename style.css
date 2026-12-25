@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263238;
+    line-height: 1.7;
+}
+
+header img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: contain;
+    display: block;
+    background: #ffffff;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 30px 20px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+}
+
+.intro img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #d6a84f;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #173b64;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+h2 {
+    color: #a36c19;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 8px 0;
+    font-size: 17px;
+}
+
+footer {
+    background: #173b64;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}/* Registration Form */
+
+.registration form {
+    max-width: 600px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.registration input,
+.registration select,
+.registration textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    background: #fff;
+}
+
+.registration textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.registration input:focus,
+.registration select:focus,
+.registration textarea:focus {
+    outline: none;
+    border-color: #173b64;
+    box-shadow: 0 0 5px #173b6440;
+}
+
+.registration button {
+    background: #173b64;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registration button:hover {
+    background: #a36c19;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 22px 15px;
+    }
+
+    header img {
+        max-height: 220px;
+    }
+}.register-btn {
+    display: inline-block;
+    background: #173b64;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.register-btn:hover {
+    background: #a36c19;
+}
