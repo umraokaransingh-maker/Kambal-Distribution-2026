@@ -140,4 +140,59 @@ footer {
 
 .register-btn:hover {
     background: #a36c19;
+}/* Important Notice Design */
+
+.notice-box {
+    background: #fff9e8;
+    border: 1px solid #e6bd63;
+    border-left: 6px solid #c58b25;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 25px 0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.notice-box h3 {
+    color: #8a5710;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #ead6a9;
+}
+
+.notice-box p {
+    color: #493b27;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+.notice-box p strong {
+    color: #a45e08;
+}
+
+.notice-box .notice-footer {
+    background: #f7e9c7;
+    padding: 12px;
+    border-radius: 7px;
+    text-align: center;
+    font-weight: bold;
+    color: #79520e;
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .notice-box {
+        padding: 16px;
+    }
+
+    .notice-box h3 {
+        font-size: 20px;
+    }
+
+    .notice-box p {
+        font-size: 15px;
+    }
 }
