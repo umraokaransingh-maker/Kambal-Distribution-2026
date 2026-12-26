@@ -39,3 +39,26 @@ document.getElementById("registrationForm")
     event.preventDefault();
     alert("फॉर्म का डिजाइन तैयार है। ऑनलाइन रजिस्ट्रेशन जल्द शुरू होगा।");
 });
+
+
+
+const photoViewer = document.getElementById("photoViewer");
+const viewerImage = document.getElementById("viewerImage");
+
+const allPhotos = document.querySelectorAll(
+    ".previous-year img"
+);
+
+allPhotos.forEach(function(photo) {
+    photo.style.cursor = "pointer";
+
+    photo.addEventListener("click", function() {
+        viewerImage.src = photo.src;
+        photoViewer.style.display = "flex";
+    });
+});
+
+photoViewer.addEventListener("click", function() {
+    photoViewer.style.display = "none";
+    viewerImage.src = "";
+});
